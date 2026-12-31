@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>SPACED — Small tools. One theme. One account.</title>
+    <meta
+      name="description"
+      content="SPACED is a personal suite of small monochrome utility apps with one shared theme, offline support, and one account."
+    />
+    <meta name="theme-color" content="#0E0E0E" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="SPACED" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SPACED" />
+    <meta property="og:title" content="SPACED — Small tools. One theme. One account." />
+    <meta
+      property="og:description"
+      content="SPACED is a personal suite of small monochrome utility apps with one shared theme, offline support, and one account."
+    />
+    <meta property="og:url" content="https://thalaivar96.github.io/" />
+    <meta property="og:image" content="https://thalaivar96.github.io/icon-512.png" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="SPACED — Small tools. One theme. One account." />
+    <meta
+      name="twitter:description"
+      content="SPACED is a personal suite of small monochrome utility apps with one shared theme, offline support, and one account."
+    />
+    <meta name="twitter:image" content="https://thalaivar96.github.io/icon-512.png" />
+
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    />
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('spaced:theme') === 'light' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', t);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', t === 'light' ? '#F4F4F4' : '#0E0E0E');
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "SPACED",
+        "url": "https://thalaivar96.github.io/",
+        "description": "SPACED is a personal suite of small monochrome utility apps with one shared theme, offline support, and one account."
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "SPACED",
+  "description": "SPACED is a personal suite of small monochrome utility apps with one shared theme, offline support, and one account.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

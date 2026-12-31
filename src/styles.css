@@ -1,0 +1,636 @@
+/* SPACED Hub — Production styles over @spaced/core v1.5.0 (InfinitySpace-frame) */
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 120;
+  padding: 10px 14px;
+  border-radius: var(--radius-control);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.hub-brand-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 2px;
+  border-radius: var(--radius-control);
+}
+
+/* Full-bleed scroll container so Hero & Footer halftone frames span 100% width */
+.hub-shell .system-main {
+  padding: 0;
+}
+
+.hub-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.hub-inner {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding-inline: 16px;
+}
+
+.hub-inner:focus {
+  outline: none;
+}
+
+@media (min-width: 640px) {
+  .hub-inner {
+    padding-inline: 24px;
+  }
+}
+
+/* 1. Hero — Borderless InfinitySpace-frame Matrix with Centered Typography */
+.hub-hero {
+  position: relative;
+  width: 100%;
+  min-height: clamp(380px, 60dvh, 560px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hub-shell[data-view='app-detail'] .hub-hero {
+  min-height: clamp(340px, 50dvh, 480px);
+}
+
+.hub-hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding-top: clamp(48px, 8vh, 88px);
+  padding-bottom: clamp(44px, 7vh, 76px);
+}
+
+.hub-hero-title {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2.75rem, 8vw, 4.75rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  text-transform: uppercase;
+}
+
+.app-hero-title {
+  font-size: clamp(2.25rem, 7vw, 4rem);
+}
+
+.hub-hero-tagline {
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  max-width: 44ch;
+}
+
+.app-hero-lead {
+  font-size: clamp(0.95rem, 2vw, 1.125rem);
+  max-width: 60ch;
+}
+
+.hub-hero-actions {
+  margin-top: 8px;
+}
+
+.app-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.app-hero-actions .btn {
+  text-decoration: none;
+}
+
+/* App Detail Hero Elements */
+.app-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-base);
+  color: var(--text-secondary);
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.app-back-link:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.app-hero-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.app-hero-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.app-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 16px;
+}
+
+.app-meta-item {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.app-meta-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+/* Shared Section Rhythm */
+.hub-section {
+  padding: clamp(40px, 6vw, 64px) 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.hub-section:first-of-type {
+  border-top: 0;
+}
+
+.hub-section:focus {
+  outline: none;
+}
+
+.hub-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.hub-section-title {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.hub-section-count {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+/* 2. Apps Grid (#/) */
+.apps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 680px) {
+  .apps-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+}
+
+.app-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.app-card:hover {
+  border-color: var(--border-strong);
+}
+
+.app-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-card-name {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  color: var(--text-primary);
+  text-transform: uppercase;
+}
+
+.app-card-name-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-card-name-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.app-card-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.app-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.app-open-link,
+.app-details-link {
+  text-decoration: none;
+  min-width: 100px;
+}
+
+/* 3. Principles / About / Why It Exists */
+.principles-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (min-width: 720px) {
+  .principles-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.principle-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+@media (min-width: 720px) {
+  .principle-item {
+    padding: 20px 20px 20px 0;
+    border-bottom: 0;
+  }
+
+  .principle-item + .principle-item {
+    padding-left: 20px;
+    border-left: 1px solid var(--border-subtle);
+  }
+}
+
+.principle-title {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.principle-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+/* Detail Feature Grid (Hairline Separated — Zero Nested Boxes) */
+.detail-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (min-width: 680px) {
+  .detail-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.detail-feature-item {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (min-width: 680px) {
+  .detail-feature-item:nth-child(odd) {
+    padding-right: 28px;
+  }
+
+  .detail-feature-item:nth-child(even) {
+    padding-left: 28px;
+    border-left: 1px solid var(--border-subtle);
+  }
+}
+
+.detail-feature-title {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.detail-feature-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* Detail Reference Table (Shortcuts / 4-Tab Workflow) */
+.detail-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.detail-table th {
+  padding: 12px 16px 12px 0;
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.detail-table td {
+  padding: 14px 16px 14px 0;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.detail-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.detail-table-key {
+  width: 170px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.detail-table-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  padding-right: 0;
+}
+
+/* Release Roadmap List */
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.roadmap-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.roadmap-badge {
+  min-width: 68px;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.roadmap-item.is-current .roadmap-badge {
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+}
+
+.roadmap-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Bottom Cross-App Navigation */
+.app-next-section {
+  padding: 28px 0;
+}
+
+.app-next-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.app-next-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color 120ms ease;
+}
+
+.app-next-link:hover {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 4. Account */
+.account-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 62ch;
+}
+
+.account-text {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.account-warning {
+  padding: 16px 18px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+/* 5. Footer — InfinitySpace-frame Halftone Echo */
+.hub-footer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hub-footer-inner {
+  position: relative;
+  z-index: 1;
+  padding-top: 52px;
+  padding-bottom: max(52px, calc(env(safe-area-inset-bottom) + 36px));
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hub-footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hub-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.hub-footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 100ms ease;
+}
+
+.hub-footer-link:hover {
+  color: var(--text-secondary);
+}
+
+.hub-footer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.hub-theme-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 40px;
+}
+
+.hub-theme-label {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* Tight mobile polish down to 360px */
+@media (max-width: 479px) {
+  .app-card {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .detail-table-key {
+    width: auto;
+    white-space: normal;
+  }
+
+  .hub-footer-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
